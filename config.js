@@ -1,0 +1,1 @@
+window.RESA_URL="";
